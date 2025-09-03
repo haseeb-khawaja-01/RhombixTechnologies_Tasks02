@@ -19,16 +19,6 @@ This project performs an **A/B Testing Analysis** to compare conversion rates be
 - Matplotlib, Seaborn
 - SciPy, statsmodels
 
-## How to Run
-1. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Open the Jupyter Notebook:
-   ```bash
-   jupyter notebook notebooks/AB_Testing_Analysis.ipynb
-   ```
-
 ## Results
 - Control Conversion ≈ 13.18%
 - Treatment Conversion ≈ 12.94%
